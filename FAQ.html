@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>FAQ | How VR Can Be Harmful</title>
+        <!-- Materialize CSS -->
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" />
+        <link rel="stylesheet" href="main.css" />
+    </head>
+    <body class="scrollspy">
+        <!-- Header / Navbar -->
+        <header>
+            <div class="navbar-fixed">
+                <nav class="white z-depth-1" role="navigation">
+                    <div class="nav-wrapper container">
+                        <a href="index.html" class="brand-logo black-text"
+                            ><img
+                                src="Images/IMS%20LOGO.jpg"
+                                alt="Site logo"
+                                style="height: 44px; vertical-align: middle; margin-right: 8px" />VR Consulting</a
+                        >
+                        <a href="#" data-target="mobile-nav" class="sidenav-trigger black-text"
+                            ><i class="material-icons">menu</i></a
+                        >
+                        <ul class="right hide-on-med-and-down">
+                            <li><a class="black-text" href="HomePage.html">Home</a></li>
+                            <li><a class="black-text" href="Info page.html">Info</a></li>
+                            <li class="active"><a class="black-text" href="FAQ.html">FAQ</a></li>
+                            <li><a class="black-text" href="About_Us.html">About Us</a></li>
+                            <li><a class="black-text" href="Contact_Us.html">Contact</a></li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+            <ul id="mobile-nav" class="sidenav">
+                <li><a href="HomePage.html">Home</a></li>
+                <li><a href="Info page.html">Info</a></li>
+                <li><a href="FAQ.html">FAQ</a></li>
+                <li><a href="About_US.html">About Us</a></li>
+                <li><a href="Contact_Us.html">Contact</a></li>
+            </ul>
+        </header>
+
+        <!-- FAQ Header -->
+        <section class="container">
+            <h3 class="center">FAQ: How VR Can Be Harmful</h3>
+            <p class="flow-text center">
+                These are some of the most common health and safety concerns associated with extended VR use.
+            </p>
+        </section>
+
+        <!-- FAQ Collapsible (Materialize JS) -->
+        <section class="container">
+            <ul class="collapsible popout">
+                <li>
+                    <div class="collapsible-header">
+                        <i class="material-icons">visibility_off</i>Can VR cause physical health issues?
+                    </div>
+                    <div class="collapsible-body">
+                        <span
+                            >Yes. Extended use of VR headsets can lead to eye strain, headaches, dizziness, or even
+                            motion sickness due to how the brain processes virtual images versus real-world
+                            movement.</span
+                        >
+                    </div>
+                </li>
+                <li>
+                    <div class="collapsible-header">
+                        <i class="material-icons">psychology</i>Does VR impact mental health?
+                    </div>
+                    <div class="collapsible-body">
+                        <span
+                            >For some users, overuse of VR can increase feelings of isolation, anxiety, or confusion
+                            between reality and virtual spaces, especially if VR replaces real social interaction.</span
+                        >
+                    </div>
+                </li>
+                <li>
+                    <div class="collapsible-header"><i class="material-icons">access_time</i>Is VR addictive?</div>
+                    <div class="collapsible-body">
+                        <span
+                            >Yes, VR can be addictive. The immersive environments may encourage users to spend hours in
+                            virtual worlds, neglecting real-life responsibilities, relationships, and physical
+                            health.</span
+                        >
+                    </div>
+                </li>
+                <li>
+                    <div class="collapsible-header">
+                        <i class="material-icons">report_problem</i>Can VR cause accidents or injuries?
+                    </div>
+                    <div class="collapsible-body">
+                        <span
+                            >Because VR blocks awareness of surroundings, users can trip, bump into objects, or fall
+                            while playing. Some games involve physical activity that can strain muscles or joints if not
+                            done safely.</span
+                        >
+                    </div>
+                </li>
+                <li>
+                    <div class="collapsible-header">
+                        <i class="material-icons">child_care</i>Is VR safe for children?
+                    </div>
+                    <div class="collapsible-body">
+                        <span
+                            >Experts recommend limiting VR use for children. Developing eyes and brains may be more
+                            sensitive to strain, and long exposure could affect perception, posture, or emotional
+                            development.</span
+                        >
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Footer -->
+        <footer class="page-footer black">
+            <div class="container">
+                <div class="row">
+                    <div class="col s12 m6">
+                        <h6 class="white-text">VR Consulting</h6>
+                        <p class="grey-text text-lighten-1">FAQ page on VR health and safety concerns.</p>
+                    </div>
+                    <div class="col s12 m6 right-align">
+                        <a class="grey-text text-lighten-3" href="info.html">Info</a>
+                        <span class="grey-text text-lighten-1"> | </span>
+                        <a class="grey-text text-lighten-3" href="faq.html">FAQ</a>
+                        <span class="grey-text text-lighten-1"> | </span>
+                        <a class="grey-text text-lighten-3" href="contact.html">Contact</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-copyrigh black">
+                <div class="container">© <span id="year"></span> Fantastic Five • Built with Materialize</div>
+            </div>
+        </footer>
+
+        <!-- Materialize JS -->
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+        <script>
+            document.addEventListener("DOMContentLoaded", function () {
+                M.AutoInit();
+                document.getElementById("year").textContent = new Date().getFullYear();
+                var elems = document.querySelectorAll(".collapsible");
+                M.Collapsible.init(elems, { accordion: false });
+            });
+        </script>
+
+    </body>
+</html>

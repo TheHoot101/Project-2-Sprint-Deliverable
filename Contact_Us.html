@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Contact | VR Consulting</title>
+        <!-- Materialize CSS -->
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" />
+        <link rel="stylesheet" href="main.css" />
+        <style>
+            .map-container {
+                position: relative;
+                overflow: hidden;
+                padding-top: 56.25%;
+            }
+            .map-container iframe {
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                border: 0;
+            }
+            .contact-table td,
+            .contact-table th {
+                white-space: nowrap;
+            }
+        </style>
+    </head>
+    <body class="scrollspy">
+        <!-- Header / Navbar -->
+        <header>
+            <div class="navbar-fixed">
+                <nav class="white z-depth-1" role="navigation">
+                    <div class="nav-wrapper container">
+                        <a href="index.html" class="brand-logo black-text"
+                            ><img
+                                src="Images/IMS%20LOGO.jpg"
+                                alt="Site logo"
+                                style="height: 44px; vertical-align: middle; margin-right: 8px" />VR Consulting</a
+                        >
+                        <a href="#" data-target="mobile-nav" class="sidenav-trigger black-text"
+                            ><i class="material-icons">menu</i></a
+                        >
+                        <ul class="right hide-on-med-and-down">
+                            <li><a class="black-text" href="HomePage.html">Home</a></li>
+                            <li><a class="black-text" href="Info page.html">Info</a></li>
+                            <li><a class="black-text" href="FAQ.html">FAQ</a></li>
+                            <li><a class="black-text" href="About_Us.html">About Us</a></li>
+                            <li class="active"><a class="black-text" href="Contact_Us.html">Contact</a></li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+            <ul id="mobile-nav" class="sidenav">
+                <li><a href="HomePage.html">Home</a></li>
+                <li><a href="Info page.html">Info</a></li>
+                <li><a href="FAQ.html">FAQ</a></li>
+                <li><a href="About_US.html">About Us</a></li>
+                <li><a href="Contact_Us.html">Contact</a></li>
+            </ul>
+        </header>
+
+        <!-- Page Intro -->
+        <section class="container">
+            <h3 class="center">Contact Us</h3>
+            <p class="flow-text center">
+                Reach out by email, phone, or the form below. You can also find us on the map.
+            </p>
+        </section>
+
+        <!-- Contacts Table -->
+        <section class="container">
+            <div class="card">
+                <div class="card-content">
+                    <span class="card-title">Team Directory</span>
+                    <div class="responsive-table">
+                        <table class="striped highlight contact-table">
+                            <thead>
+                                <tr>
+                                    <th>Names</th>
+                                    <th>Contact Info</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Andrew Albright</td>
+                                    <td>
+                                        <a href="mailto:albriga4@miamioh.edu">albriga4@miamioh.edu</a> · 937‑510‑1310
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Brody Hazel</td>
+                                    <td><a href="mailto:hazelbc@miamioh.edu">hazelbc@miamioh.edu</a> · 618‑771‑6738</td>
+                                </tr>
+                                <tr>
+                                    <td>Charlie Frankenberg</td>
+                                    <td>
+                                        <a href="mailto:frankec6@miamioh.edu">frankec6@miamioh.edu</a> · 614‑687‑3110
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Max Arnold</td>
+                                    <td>
+                                        <a href="mailto:arnold50@miamioh.edu">arnold50@miamioh.edu</a> · 440‑665‑3243
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Oscar Cashaw</td>
+                                    <td>
+                                        <a href="mailto:cashawoz@miamioh.edu">cashawoz@miamioh.edu</a> · 937‑301‑0398
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map + Form -->
+        <section class="container">
+            <div class="row">
+                <!-- Map -->
+                <div class="col s12 m6">
+                    <div class="card">
+                        <div class="card-content">
+                            <span class="card-title">Where to Find Us</span>
+                            <div class="map-container z-depth-1">
+                                <iframe
+                                    title="Map to McVey Data Science Building"
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3660.5523520907304!2d-84.736828999919!3d39.51120905855356!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88403d78f83f6be5%3A0x38a0e4c65bce2a81!2sMcVey%20Data%20Science%20Building!5e0!3m2!1sen!2sus!4v1759948503907!5m2!1sen!2sus"
+                                    allowfullscreen
+                                    loading="lazy"
+                                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formspree Form -->
+                <div class="col s12 m6">
+                    <div class="card">
+                        <div class="card-content">
+                            <span class="card-title">Ask Us a Question</span>
+                            <!-- INSTRUCTOR NOTE: Formspree endpoint wired. Submit once, then include confirmation screenshot as images/contactus.jpg in your ZIP. -->
+                            <form action="https://formspree.io/f/xzzjaope" method="POST">
+                                <div class="input-field">
+                                    <input id="name" name="name" type="text" required />
+                                    <label for="name">Your Name</label>
+                                </div>
+                                <div class="input-field">
+                                    <input id="email" name="_replyto" type="email" required />
+                                    <label for="email">Email</label>
+                                </div>
+                                <div class="input-field">
+                                    <input
+                                        id="phone"
+                                        name="phone"
+                                        type="tel"
+                                        pattern="^[0-9\-\s\(\)\.]{7,}$"
+                                        placeholder="999-99-9999"
+                                        required />
+                                    <label for="phone">Phone Number</label>
+                                </div>
+                                <div class="input-field">
+                                    <textarea
+                                        id="message"
+                                        name="message"
+                                        class="materialize-textarea"
+                                        rows="8"
+                                        required></textarea>
+                                    <label for="message">Questions / Comments</label>
+                                </div>
+                                <button class="btn waves-effect waves-light" type="submit">
+                                    Submit<i class="material-icons right">send</i>
+                                </button>
+                                <p class="grey-text" style="margin-top: 8px">
+                                    After submitting, check your email and save a screenshot of the submission as
+                                    <strong>images/contactus.jpg</strong> for your ZIP.
+                                </p>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="page-footer black">
+            <div class="container">
+                <div class="row">
+                    <div class="col s12 m6">
+                        <h6 class="white-text">VR Consulting</h6>
+                        <p class="grey-text text-lighten-1">Get in touch—we'll respond within 1–2 business days.</p>
+                    </div>
+                    <div class="col s12 m6 right-align">
+                        <a class="grey-text text-lighten-3" href="info.html">Info</a>
+                        <span class="grey-text text-lighten-1"> | </span>
+                        <a class="grey-text text-lighten-3" href="faq.html">FAQ</a>
+                        <span class="grey-text text-lighten-1"> | </span>
+                        <a class="grey-text text-lighten-3" href="contact.html">Contact</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-copyrigh black">
+                <div class="container">© <span id="year"></span> Fantastic Five • Built with Materialize</div>
+            </div>
+        </footer>
+
+        <!-- Materialize JS -->
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+        <script>
+            document.addEventListener("DOMContentLoaded", function () {
+                M.AutoInit();
+                document.getElementById("year").textContent = new Date().getFullYear();
+            });
+        </script>
+    </body>
+</html>

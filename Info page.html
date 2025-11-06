@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Information | Virtual Reality Consulting</title>
+        <!-- Materialize CSS -->
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" />
+        <link rel="stylesheet" href="main.css" />
+        <style>
+            /* Page‑specific tweaks (ok to keep brief) */
+            .banner {
+                background: #111 url("images/slide3.jpg") center/cover no-repeat;
+                min-height: 240px;
+            }
+            .banner .overlay {
+                background: rgba(0, 0, 0, 0.55);
+                min-height: 240px;
+            }
+            .section-title {
+                margin-bottom: 16px;
+            }
+            .vr-img {
+                height: 220px;
+                object-fit: cover;
+            }
+        </style>
+    </head>
+    <body class="scrollspy">
+        <!-- Header / Navbar (consistent across pages) -->
+        <header>
+            <div class="navbar-fixed">
+                <nav class="white z-depth-1" role="navigation">
+                    <div class="nav-wrapper container">
+                        <a href="index.html" class="brand-logo black-text"
+                            ><img
+                                src="Images/IMS%20LOGO.jpg"
+                                alt="Site logo"
+                                style="height: 44px; vertical-align: middle; margin-right: 8px" />VR Consulting</a
+                        >
+                        <a href="#" data-target="mobile-nav" class="sidenav-trigger black-text"
+                            ><i class="material-icons">menu</i></a
+                        >
+                        <ul class="right hide-on-med-and-down">
+                            <li><a class="black-text" href="HomePage.html">Home</a></li>
+                            <li class="active"><a class="black-text" href="Info page.html">Info</a></li>
+                            <li><a class="black-text" href="FAQ.html">FAQ</a></li>
+                            <li><a class="black-text" href="About_Us.html">About Us</a></li>
+                            <li><a class="black-text" href="Contact_Us.html">Contact</a></li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+            <ul id="mobile-nav" class="sidenav">
+                <li><a href="HomePage.html">Home</a></li>
+                <li><a href="Info page.html">Info</a></li>
+                <li><a href="FAQ.html">FAQ</a></li>
+                <li><a href="About_US.html">About Us</a></li>
+                <li><a href="Contact_Us.html">Contact</a></li>
+            </ul>
+        </header>
+
+        <!-- Hero Banner -->
+        <div class="banner">
+            <div class="overlay valign-wrapper">
+                <div class="container center white-text">
+                    <h3 class="thin">Information</h3>
+                    <p class="flow-text">
+                        Background knowledge on virtual‑reality headsets, technology, and real‑world uses.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Overview -->
+        <section class="container" id="overview">
+            <div class="row">
+                <div class="col s12 m7">
+                    <h5 class="section-title">What is a VR headset?</h5>
+                    <p>
+                        A virtual‑reality (VR) headset is a head‑mounted device that uses near‑eye stereoscopic
+                        displays, lenses, and positional tracking to immerse the user in a simulated environment. VR
+                        headsets are common in gaming but also support training, simulation, and education.
+                    </p>
+                    <!-- Component not covered in class: Chips -->
+                    <div>
+                        <div class="chip">Gaming</div>
+                        <div class="chip">Training</div>
+                        <div class="chip">Healthcare</div>
+                        <div class="chip">Education</div>
+                    </div>
+                </div>
+                <div class="col s12 m5">
+                    <img
+                        class="responsive-img z-depth-1 materialboxed"
+                        src="images/History-of-Virtual-Reality.jpg"
+                        alt="Historic VR montage" />
+                </div>
+            </div>
+        </section>
+
+        <!-- History -->
+        <section class="container" id="history">
+            <h5 class="section-title">History Highlights</h5>
+            <div class="row">
+                <div class="col s12 m6">
+                    <div class="card">
+                        <div class="card-image">
+                            <img
+                                class="vr-img materialboxed"
+                                src="images/VR%20History%20Reference.png"
+                                alt="Timeline graphic of early VR" />
+                            <span class="card-title">Early Development</span>
+                        </div>
+                        <div class="card-content">
+                            <p>
+                                1980s–1990s: VPL Research pioneered early headsets. Sega announced the
+                                <em>SEGA VR</em> (unreleased for home), and Forte introduced the <em>VFX‑1</em> with
+                                stereo displays and 3‑axis head tracking. Sony’s <em>Glasstron</em> (1997) offered
+                                optional positional sensing. These concepts were limited by display and tracking tech
+                                and didn’t achieve commercial success.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col s12 m6">
+                    <div class="card">
+                        <div class="card-image">
+                            <img class="vr-img materialboxed" src="Images/VRCLOSESET.webp" alt="Modern VR headset closeup" />
+                            <span class="card-title">21st‑Century Resurgence</span>
+                        </div>
+                        <div class="card-content">
+                            <p>
+                                2012–present: Oculus Rift reignited consumer VR. Facebook acquired Oculus (2014). Sony
+                                launched <em>PlayStation VR</em> (2016). Valve partnered with HTC for the room‑scale
+                                <em>Vive</em> (2016) and later released <em>Index</em> (2019). Standalone headsets like
+                                <em>Oculus Go</em> and <em>Quest</em> removed the PC/phone requirement with on‑board
+                                compute and inside‑out tracking.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technology -->
+        <section class="container" id="technology">
+            <h5 class="section-title">Core Technology</h5>
+            <div class="row">
+                <div class="col s12 m6">
+                    <h6>Lenses & Optics</h6>
+                    <p>
+                        Fresnel lenses map a near display to a wide field of view with a comfortable focal distance.
+                        Software corrects distortion and chromatic aberration. Some headsets support IPD adjustment and
+                        prescription inserts.
+                    </p>
+                    <h6>Latency</h6>
+                    <p>
+                        Low motion‑to‑photon latency is critical to reduce VR sickness. GPUs must sustain high, stable
+                        frame rates. <strong>Foveated rendering</strong> uses eye tracking to render full detail only
+                        where you’re looking, reducing workload.
+                    </p>
+                </div>
+                <div class="col s12 m6">
+                    <!-- CSS feature not covered in class: responsive table -->
+                    <h6 class="section-title">Example Headset Landscape</h6>
+                    <table class="striped responsive-table">
+                        <thead>
+                            <tr>
+                                <th>Model</th>
+                                <th>Type</th>
+                                <th>Notable Feature</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>PlayStation VR</td>
+                                <td>Tethered</td>
+                                <td>Console‑based VR with tracked controllers</td>
+                            </tr>
+                            <tr>
+                                <td>HTC Vive</td>
+                                <td>Tethered / Room‑Scale</td>
+                                <td>External base stations for precise tracking</td>
+                            </tr>
+                            <tr>
+                                <td>Oculus Quest</td>
+                                <td>Standalone</td>
+                                <td>Inside‑out tracking; PC‑optional via Link</td>
+                            </tr>
+                            <tr>
+                                <td>Valve Index</td>
+                                <td>Tethered</td>
+                                <td>High refresh rates; finger tracking controllers</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Use Cases -->
+        <section class="container" id="uses">
+            <h5 class="section-title">Real‑World Uses</h5>
+            <ul class="collapsible popout">
+                <li>
+                    <div class="collapsible-header">
+                        <i class="material-icons">medical_services</i>Medical Training & Diagnostics
+                    </div>
+                    <div class="collapsible-body">
+                        <span
+                            >Students rehearse procedures in safe, repeatable simulations and can observe a lead
+                            surgeon’s perspective. Image‑guided surgery overlays imaging data to support
+                            precision.</span
+                        >
+                    </div>
+                </li>
+                <li>
+                    <div class="collapsible-header"><i class="material-icons">military_tech</i>Military Training</div>
+                    <div class="collapsible-body">
+                        <span
+                            >Immersive drills allow repetition of complex scenarios without real‑world risk. Constraints
+                            include indoor use and environmental comfort compared with field conditions.</span
+                        >
+                    </div>
+                </li>
+                <li>
+                    <div class="collapsible-header"><i class="material-icons">health_and_safety</i>Health & Safety</div>
+                    <div class="collapsible-body">
+                        <span
+                            >Employees practice responses to fires, equipment failures, or chemical spills in a
+                            controlled environment, improving readiness while minimizing hazards.</span
+                        >
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Bibliography -->
+        <section class="container" id="bibliography">
+            <h5 class="section-title">Bibliography</h5>
+            <ol>
+                <li>
+                    <a href="https://en.wikipedia.org/wiki/Virtual_reality_headset" target="_blank" rel="noopener"
+                        >Virtual Reality Headset (Wikipedia)</a
+                    >
+                </li>
+                <li>
+                    <a
+                        href="https://medium.com/@inte-catalyst/economic-impact-of-virtual-reality-a-deep-dive-into-vrs-financial-potential-8d2a8dd4a463"
+                        target="_blank"
+                        rel="noopener"
+                        >Economic Impact of Virtual Reality</a
+                    >
+                </li>
+                <li>
+                    <a
+                        href="https://nextgeninvent.com/blogs/the-evolution-of-virtual-reality/"
+                        target="_blank"
+                        rel="noopener"
+                        >The Evolution of Virtual Reality</a
+                    >
+                </li>
+            </ol>
+        </section>
+
+        <!-- Footer -->
+        <footer class="page-footer black">
+            <div class="container">
+                <div class="row">
+                    <div class="col s12 m6">
+                        <h6 class="white-text">VR Consulting</h6>
+                        <p class="grey-text text-lighten-1">
+                            Informational page for IMS 222 Sprint #2 (MaterializeCSS).
+                        </p>
+                    </div>
+                    <div class="col s12 m6 right-align">
+                        <a class="grey-text text-lighten-3" href="info.html">Info</a>
+                        <span class="grey-text text-lighten-1"> | </span>
+                        <a class="grey-text text-lighten-3" href="faq.html">FAQ</a>
+                        <span class="grey-text text-lighten-1"> | </span>
+                        <a class="grey-text text-lighten-3" href="contact.html">Contact</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-copyrigh black">
+                <div class="container">© <span id="year"></span> Fantastic Five • Built with Materialize</div>
+            </div>
+        </footer>
+
+        <!-- Materialize JS -->
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+        <script>
+            document.addEventListener("DOMContentLoaded", function () {
+                M.AutoInit();
+                document.getElementById("year").textContent = new Date().getFullYear();
+
+                // Extra JS feature not covered in class: Parallax optional if you add a parallax section on this page.
+                var boxes = document.querySelectorAll(".materialboxed");
+                M.Materialbox.init(boxes);
+            });
+        </script>
+    </body>
+</html>

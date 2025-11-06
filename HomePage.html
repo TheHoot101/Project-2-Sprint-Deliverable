@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Home | The Other Reality of VR</title>
+        <!-- Materialize CSS -->
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" />
+        <link rel="stylesheet" href="main.css" />
+        <style>
+            .hero .slider {
+                height: 520px;
+            }
+            .wide-img {
+                height: 340px;
+                object-fit: cover;
+            }
+        </style>
+    </head>
+    <body class="scrollspy">
+        <!-- Header / Navbar -->
+        <header>
+            <div class="navbar-fixed">
+                <nav class="white z-depth-1" role="navigation">
+                    <div class="nav-wrapper container">
+                        <a href="index.html" class="brand-logo black-text"
+                            ><img
+                                src="Images/IMS%20LOGO.jpg"
+                                alt="Site logo"
+                                style="height: 44px; vertical-align: middle; margin-right: 8px" />VR Consulting</a
+                        >
+                        <a href="#" data-target="mobile-nav" class="sidenav-trigger black-text"
+                            ><i class="material-icons">menu</i></a
+                        >
+                        <ul class="right hide-on-med-and-down">
+                            <li class="active"><a class="black-text" href="HomePage.html">Home</a></li>
+                            <li><a class="black-text" href="Info page.html">Info</a></li>
+                            <li><a class="black-text" href="FAQ.html">FAQ</a></li>
+                            <li><a class="black-text" href="About_Us.html">About Us</a></li>
+                            <li><a class="black-text" href="Contact_Us.html">Contact</a></li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+            <ul id="mobile-nav" class="sidenav">
+                <li><a href="HomePage.html">Home</a></li>
+                <li><a href="Info page.html">Info</a></li>
+                <li><a href="FAQ.html">FAQ</a></li>
+                <li><a href="About_US.html">About Us</a></li>
+                <li><a href="Contact_Us.html">Contact</a></li>
+            </ul>
+        </header>
+
+        <!-- Hero Slider (required slideshow: 4 images) -->
+        <section class="hero">
+            <div class="slider">
+                <ul class="slides">
+                    <li>
+                        <img src="Images/DUDEVRGUY.jpg" alt="VR player in room" />
+                        <div class="caption left-align">
+                            <h3>The Other Reality of VR</h3>
+                            <h5 class="light grey-text text-lighten-3">Immersion, benefits, and tradeoffs.</h5>
+                        </div>
+                    </li>
+                    <li>
+                        <img src="Images/VRCLOSESET.webp" alt="Closeup of headset" />
+                        <div class="caption right-align">
+                            <h3>Motion & Mind</h3>
+                            <h5 class="light grey-text text-lighten-3">Why latency and locomotion matter.</h5>
+                        </div>
+                    </li>
+                    <li>
+                        <img src="Images/vBLUE%20VR.jpg" alt="Blue glow VR scene" />
+                        <div class="caption center-align">
+                            <h3>Healthy Habits</h3>
+                            <h5 class="light grey-text text-lighten-3">Balance screen time and breaks.</h5>
+                        </div>
+                    </li>
+                    <li>
+                        <img src="Images/TEAMVR.jpg" alt="Players in multiplayer VR" />
+                        <div class="caption left-align">
+                            <h3>Play With Purpose</h3>
+                            <h5 class="light grey-text text-lighten-3">Safety tips for longer sessions.</h5>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Intro -->
+        <section class="container">
+            <h4 class="center">The Other Reality of Virtual Reality</h4>
+            <p class="flow-text center">
+                VR’s rise brought new experiences—and new questions—around motion sickness, being chronically online,
+                and “phantom sense.” Below are quick explainers with gameplay examples.
+            </p>
+        </section>
+
+        <!-- Cards with imagery -->
+        <section class="container">
+            <div class="row">
+                <div class="col s12 m6">
+                    <div class="card">
+                        <div class="card-image">
+                            <img class="wide-img" src="Images/VR%20HEADSET.png" alt="VR headset and controllers" />
+                            <span class="card-title">VR Sickness</span>
+                        </div>
+                        <div class="card-content">
+                            <p>
+                                VR can feel convincingly real. When your eyes say you’re sprinting or falling but your
+                                inner ear says you’re standing still, motion sickness can result—especially in
+                                locomotion‑heavy games.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col s12 m6">
+                    <div class="card">
+                        <div class="card-image">
+                            <img class="wide-img" src="Images/vBLUE%20VR.jpg" alt="Abstract blue VR art" />
+                            <span class="card-title">Chronically Online</span>
+                        </div>
+                        <div class="card-content">
+                            <p>
+                                Immersive loops make long sessions tempting. Setting timers, using comfort options, and
+                                taking breaks can keep gaming from crowding out school, work, and sleep.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gameplay Embeds (responsive) -->
+        <section class="container">
+            <div class="row">
+                <div class="col s12 m6">
+                    <h5>Gorilla Tag Gameplay</h5>
+                    <p>High‑movement locomotion like climbing and leaping can trigger nausea for some players.</p>
+                    <div class="video-container">
+                        <iframe
+                            src="https://www.youtube.com/embed/MxAc712zlB4"
+                            title="Gorilla Tag gameplay"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen></iframe>
+                    </div>
+                    <img
+                        class="responsive-img z-depth-1"
+                        src="images/gorilla-tag-pictures-nwmpeub8ncdcx3ol.jpg"
+                        alt="Gorilla Tag screenshot" />
+                </div>
+                <div class="col s12 m6">
+                    <h5>SUPERHOT VR Gameplay</h5>
+                    <p>Unique stop‑when‑you‑move mechanics keep intensity high and sessions long—plan breaks.</p>
+                    <div class="video-container">
+                        <iframe
+                            src="https://www.youtube.com/embed/9KDxMbKWw5g"
+                            title="SUPERHOT VR gameplay"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen></iframe>
+                    </div>
+                    <img class="responsive-img z-depth-1" src="images/SuperHot.jpg" alt="SUPERHOT VR screenshot" />
+                </div>
+            </div>
+        </section>
+
+        <!-- Phantom Sense -->
+        <section class="container">
+            <h5>Phantom Sense</h5>
+            <p>
+                Some players report feeling touch or heat in real life when something happens to their avatar. While
+                embodiment can be powerful, claims often exceed what VR hardware can produce. Here’s a short clip
+                discussing it:
+            </p>
+            <p>
+                <a class="btn-flat" href="https://www.youtube.com/shorts/sIJWhR0jwiA" target="_blank" rel="noopener"
+                    >Watch the clip</a
+                >
+            </p>
+        </section>
+
+        <!-- Footer -->
+        <footer class="page-footer black">
+            <div class="container">
+                <div class="row">
+                    <div class="col s12 m6">
+                        <h6 class="white-text">VR Consulting</h6>
+                        <p class="grey-text text-lighten-1">Balanced perspectives on virtual reality.</p>
+                    </div>
+                    <div class="col s12 m6 right-align">
+                        <a class="grey-text text-lighten-3" href="info.html">Info</a>
+                        <span class="grey-text text-lighten-1"> | </span>
+                        <a class="grey-text text-lighten-3" href="faq.html">FAQ</a>
+                        <span class="grey-text text-lighten-1"> | </span>
+                        <a class="grey-text text-lighten-3" href="contact.html">Contact</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-copyrigh black">
+                <div class="container">© <span id="year"></span> Fantastic Five • Built with Materialize</div>
+            </div>
+        </footer>
+
+        <!-- Materialize JS -->
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+        <script>
+            document.addEventListener("DOMContentLoaded", function () {
+                M.AutoInit();
+                document.getElementById("year").textContent = new Date().getFullYear();
+
+                // Slider options (slideshow requirement)
+                var sliders = document.querySelectorAll(".slider");
+                M.Slider.init(sliders, { height: 520, interval: 4200, indicators: true });
+            });
+        </script>
+
+    </body>
+</html>
